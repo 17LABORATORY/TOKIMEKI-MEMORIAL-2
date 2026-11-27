@@ -7,10 +7,6 @@
 
 최신 버전: 2026/10/20
 
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=aYw5Ir2pljo">
-    <img src="https://youtube.com" alt="두근두근 메모리얼 2 한국어판 정식 릴리즈 샘플 영상 보러가기" width="640">
-  </a>
-</div>
+<img width="1280" height="960" alt="ときめきメモリアル２ (DISC 1) 2026-11-28-01-28-36" src="https://github.com/user-attachments/assets/1392792f-e4be-4293-af33-2f93d1df7781" />
 
 
