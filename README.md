@@ -34,7 +34,7 @@
     실기 사용 시 더 긴 로딩 시간이나 예상치 못한 오류 등의 가능성은 존재합니다.
 
 ★ 배포처<br>
-  https://17labs.tistory.com
+  https://17labs.tistory.com<br>
   https://github.com/17LABORATORY/
 
 [바뀐 점]<br>
