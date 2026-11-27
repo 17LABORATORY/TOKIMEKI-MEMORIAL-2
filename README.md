@@ -1,6 +1,8 @@
 # TOKIMEKI-MEMORIAL-2
 두근두근 메모리얼 2 - 한국어판 패치 (2026/10/20)
 
+<img width="1280" height="960" alt="ときめきメモリアル２ (DISC 1) 2026-11-28-01-28-36" src="https://github.com/user-attachments/assets/1392792f-e4be-4293-af33-2f93d1df7781" />
+
 ★ 이 패치의 역할은<br><br>
   1999년 PlayStation으로 발매된  「ときめきメモリアル2」 일본어판을 한국어판으로 바꾸는 패치입니다.
   대상은 PlayStation the BEST 판으로 알려져 있는 (Rev 1) 판본입니다.
@@ -70,7 +72,3 @@
 
 ときめきメモリアル2 © Konami Digital Entertainment.<br>
 이 패치는 비공식 팬 번역이며, 원저작권자와는 아무런 관련이 없습니다.
-
-<img width="1280" height="960" alt="ときめきメモリアル２ (DISC 1) 2026-11-28-01-28-36" src="https://github.com/user-attachments/assets/1392792f-e4be-4293-af33-2f93d1df7781" />
-
-
