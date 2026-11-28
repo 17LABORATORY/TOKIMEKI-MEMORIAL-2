@@ -1,5 +1,5 @@
 # TOKIMEKI-MEMORIAL-2
-두근두근 메모리얼 2 - 한국어판 패치 (2026/10/20)
+두근두근 메모리얼 2 - 한국어 패치 (2026-10-20)
 
 <img width="1280" height="960" alt="ときめきメモリアル２ (DISC 1) 2026-11-28-01-28-36" src="https://github.com/user-attachments/assets/1392792f-e4be-4293-af33-2f93d1df7781" />
 
